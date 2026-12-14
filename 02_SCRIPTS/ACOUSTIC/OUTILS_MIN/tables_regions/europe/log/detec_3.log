@@ -1,0 +1,154 @@
+Lancement Detec_3 : 19:50:45:699
+detec->IThread=2
+LINWIN =  1
+VERQT =  5
+_timeExpansion = 1
+_wathPath=/Users/mathysdussel/TADARIDA_RSDB_MS/test/wav     _txtPath=/Users/mathysdussel/TADARIDA_RSDB_MS/test/wav/txt
+dtt modefreq=1
+Begin:CSE-RHIEUR-MS-00068_eur12_female_hip-hip_0000002.wav :  r:/Users/mathysdussel/TADARIDA_RSDB_MS/test/wav   -   19:50:45:704
+c:
+g=1
+sfte=500000
+too long
+End:19:50:45:758
+Begin:CSE-RHIEUR-MS-00112_euryale6_40_15_eab_500kHz_2007-06-14_22_54_12_0000005.wav :  r:/Users/mathysdussel/TADARIDA_RSDB_MS/test/wav   -   19:50:45:758
+c:
+g=1
+sfte=500000
+cF
+cN
+sD: 
+dP
+sP
+End:19:50:45:849
+Begin:CSE-RHIEUR-MS-00116_euryale6_40_15_eab_500kHz_2007-06-14_22_54_12_0000002_3.wav :  r:/Users/mathysdussel/TADARIDA_RSDB_MS/test/wav   -   19:50:45:849
+c:
+g=1
+sfte=500000
+cF
+cN
+sD: 
+dP
+sP
+End:19:50:45:962
+Begin:CSE-RHIEUR-MS-00120_euryale6_40_15_eab_500kHz_2007-06-14_22_54_12_0000003_4.wav :  r:/Users/mathysdussel/TADARIDA_RSDB_MS/test/wav   -   19:50:45:962
+c:
+g=1
+sfte=500000
+cF
+cN
+sD: 
+dP
+sP
+End:19:50:46:044
+Begin:CSE-RHIEUR-MS-00124_euryale6_40_15_eab_500kHz_2007-06-14_22_54_12_0000003_11.wav :  r:/Users/mathysdussel/TADARIDA_RSDB_MS/test/wav   -   19:50:46:044
+c:
+g=1
+sfte=500000
+cF
+cN
+sD: 
+dP
+sP
+End:19:50:46:118
+Begin:CSE-RHIEUR-MS-00128_euryale6_40_15_eab_500kHz_2007-06-14_22_54_12_0000003_9.wav :  r:/Users/mathysdussel/TADARIDA_RSDB_MS/test/wav   -   19:50:46:118
+c:
+g=1
+sfte=500000
+cF
+cN
+sD: 
+dP
+sP
+End:19:50:46:218
+Begin:CSE-RHIHIP-MS-01218_hippo7_20_15_fl_fs500_0000026_2.wav :  r:/Users/mathysdussel/TADARIDA_RSDB_MS/test/wav   -   19:50:46:218
+c:
+g=1
+sfte=500000
+cF
+cN
+sD: 
+dP
+sP
+End:19:50:46:300
+Begin:CSE-RHIHIP-MS-01239_hippo7_20_15_fl_fs500_0000026.wav :  r:/Users/mathysdussel/TADARIDA_RSDB_MS/test/wav   -   19:50:46:300
+c:
+g=1
+sfte=500000
+cF
+cN
+sD: 
+dP
+sP
+End:19:50:46:393
+Begin:CSE-RHIHIP-MS-01253_hippo2_20_15_eab_fs250_avi1_122007-06-30_01_47_54_0000046.wav :  r:/Users/mathysdussel/TADARIDA_RSDB_MS/test/wav   -   19:50:46:393
+c:
+g=1
+sfte=250000
+cF
+cN
+sD: 
+dP
+sP
+End:19:50:46:466
+Begin:CSE-RHIHIP-MS-01264_hippo7_20_15_eab_fs250_avi1_9_0000002.wav :  r:/Users/mathysdussel/TADARIDA_RSDB_MS/test/wav   -   19:50:46:466
+c:
+g=1
+sfte=250000
+cF
+cN
+sD: 
+dP
+sP
+End:19:50:46:529
+Begin:CSE-RHIHIP-MS-01292_hippo2_20_15_fl_fs5002007-06-30_00_33_52_00000044_2.wav :  r:/Users/mathysdussel/TADARIDA_RSDB_MS/test/wav   -   19:50:46:529
+c:
+g=1
+sfte=250000
+cF
+cN
+sD: 
+dP
+sP
+End:19:50:46:592
+Begin:CSE-RHIHIP-MS-01296_hippo2_20_15_fl_fs5002007-06-30_00_33_52_0000006_2.wav :  r:/Users/mathysdussel/TADARIDA_RSDB_MS/test/wav   -   19:50:46:592
+c:
+g=1
+sfte=250000
+cF
+cN
+sD: 
+dP
+sP
+End:19:50:46:648
+Begin:CSE-RHIHIP-MS-01304_hippo7_20_15_fl_fs500_0000014_1.wav :  r:/Users/mathysdussel/TADARIDA_RSDB_MS/test/wav   -   19:50:46:648
+c:
+g=1
+sfte=250000
+cF
+cN
+sD: 
+dP
+sP
+End:19:50:46:712
+Begin:CSE-RHIHIP-MS-01308_hippo7_20_15_fl_fs500_000002_3.wav :  r:/Users/mathysdussel/TADARIDA_RSDB_MS/test/wav   -   19:50:46:712
+c:
+g=1
+sfte=250000
+cF
+cN
+sD: 
+dP
+sP
+End:19:50:46:776
+Begin:CSE-RHIHIP-MS-01312_hippo7_20_15_fl_fs500_000002.wav :  r:/Users/mathysdussel/TADARIDA_RSDB_MS/test/wav   -   19:50:46:776
+c:
+g=1
+sfte=250000
+cF
+cN
+sD: 
+dP
+sP
+End:19:50:46:845
+End of treatments by Detec object_3 : 19:50:46:845

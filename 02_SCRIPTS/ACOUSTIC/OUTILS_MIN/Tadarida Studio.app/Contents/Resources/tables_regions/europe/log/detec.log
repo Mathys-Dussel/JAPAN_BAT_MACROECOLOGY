@@ -1,0 +1,58 @@
+Lancement Detec : 15:28:57:810
+detec->IThread=0
+LINWIN =  1
+VERQT =  5
+_timeExpansion = 1
+_wathPath=/Users/mathysdussel/Documents/ETUDES/STAGES/MACROECO/STAGE/TADARIDA/DONNEES_TESTS/AUTRE/     _txtPath=/Users/mathysdussel/Documents/ETUDES/STAGES/MACROECO/STAGE/TADARIDA/DONNEES_TESTS/AUTRE//txt
+dtt modefreq=1
+Begin:A006152_SSCDSCAFCT.WAV :  r:/Users/mathysdussel/Documents/ETUDES/STAGES/MACROECO/STAGE/TADARIDA/DONNEES_TESTS/AUTRE/   -   15:28:57:817
+c:
+g=1
+sfte=256000
+cF
+cN
+sD: 
+dP
+sP
+End:15:28:58:057
+Begin:A006153_JWVLZSGTPH.WAV :  r:/Users/mathysdussel/Documents/ETUDES/STAGES/MACROECO/STAGE/TADARIDA/DONNEES_TESTS/AUTRE/   -   15:28:58:057
+c:
+g=1
+sfte=256000
+cF
+cN
+sD: 
+dP
+sP
+End:15:28:58:302
+Begin:A006154_ZPINAIFOYT.WAV :  r:/Users/mathysdussel/Documents/ETUDES/STAGES/MACROECO/STAGE/TADARIDA/DONNEES_TESTS/AUTRE/   -   15:28:58:302
+c:
+g=1
+sfte=256000
+cF
+cN
+sD: 
+dP
+sP
+End:15:28:58:565
+Begin:A006155_QVKJYLOBEY.WAV :  r:/Users/mathysdussel/Documents/ETUDES/STAGES/MACROECO/STAGE/TADARIDA/DONNEES_TESTS/AUTRE/   -   15:28:58:565
+c:
+g=1
+sfte=256000
+cF
+cN
+sD: 
+dP
+sP
+End:15:28:58:832
+Begin:A006156_ZJWSPQHXOH.WAV :  r:/Users/mathysdussel/Documents/ETUDES/STAGES/MACROECO/STAGE/TADARIDA/DONNEES_TESTS/AUTRE/   -   15:28:58:832
+c:
+g=1
+sfte=256000
+cF
+cN
+sD: 
+dP
+sP
+End:15:28:59:007
+End of treatments by Detec object : 15:28:59:007
