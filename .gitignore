@@ -9,9 +9,6 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Rasters et données brutes volumineuses
-01_DATA/RAW/
-01_DATA/PROCESSED/SDM/RASTERS/
-01_DATA/PROCESSED/ACOUSTICS/
 *.tif
 *.tiff
 *.nc
